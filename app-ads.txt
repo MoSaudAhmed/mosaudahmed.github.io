@@ -185,6 +185,7 @@ bidmachine.io, 100, RESELLER
 vidazoo.com, 6ab4e4454da99de3c4d515c9, RESELLER, b6ada874b4d7d0b2
 
 # -- Bigo Ads --
+bigo.sg,n7f3tc4l2q,DIRECT
 bigo.sg,kfpurkmv8g,DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER
